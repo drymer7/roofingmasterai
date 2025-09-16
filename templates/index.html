@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Tree Service Lead Capture</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Smart Tree Service</h1>
+    <p>Get faster estimates and book your tree service with AI‑powered convenience.</p>
+  </header>
+  <main>
+    <section class="form-section">
+      <h2>Request Your Free Estimate</h2>
+      <form action="{{ url_for('lead') }}" method="post" enctype="multipart/form-data">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+
+        <label for="address">Service Address</label>
+        <input type="text" id="address" name="address" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Describe your tree service needs"></textarea>
+
+        <label for="photo">Tree Photo (optional)</label>
+        <input type="file" id="photo" name="photo" accept="image/*">
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Smart Tree Service. All rights reserved.</p>
+  </footer>
+</body>
+</html>
